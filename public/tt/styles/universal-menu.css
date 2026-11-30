@@ -338,6 +338,11 @@ body.dark .um {
   background: var(--um-surface2);
 }
 
+/* A heading inside the left column's rows, e.g. "Admin". */
+.um-eyebrow--group {
+  margin: 6px 0 4px;
+}
+
 /* 2 · Products */
 .um-tiles {
   display: grid;
@@ -528,8 +533,14 @@ body.dark .um {
   text-transform: uppercase;
 }
 
-.um-foot a:hover {
+.um-foot__legal a:hover {
   color: var(--um-text);
+}
+
+/* Company name, email and phone are links that read as plain text. */
+.um-foot__company a {
+  color: inherit;
+  text-decoration: none;
 }
 
 /* Tablet and narrow laptop: two columns. The app's pages stay on the left;
